@@ -2,7 +2,7 @@
 window.SILVER_TRADING = {
   "capital": {
     "initial": 10000,
-    "current": 30633.08,
+    "current": 35362.62,
     "snapshots": [
       {
         "date": "2026-08-17",
@@ -227,6 +227,22 @@ window.SILVER_TRADING = {
         "journalId": "",
         "note": "",
         "capital": 30633.08
+      },
+      {
+        "date": "2026-11-27",
+        "pnl": null,
+        "pnlPercent": null,
+        "journalId": "",
+        "note": "",
+        "capital": 33045.62
+      },
+      {
+        "date": "2026-11-30",
+        "pnl": null,
+        "pnlPercent": null,
+        "journalId": "",
+        "note": "",
+        "capital": 35362.62
       }
     ],
     "monthly": [],
